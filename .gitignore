@@ -1,0 +1,7 @@
+survey_results_public.csv
+*.tsv
+homework*.ipynb
+.claude/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
